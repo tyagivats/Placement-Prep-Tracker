@@ -1,0 +1,31 @@
+* { font-family: 'Segoe UI', sans-serif; }
+body {
+  background: linear-gradient(135deg, #FFF5F7 0%, #E0E7FF 40%, #C7D2FE 70%, #A5B4FC 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+}
+.glass-card {
+  background: rgba(255,255,255,0.92);
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(99,102,241,0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.8);
+}
+.stat-card {
+  border: none !important;
+  border-radius: 18px !important;
+  color: white;
+  padding: 22px !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: transform 0.2s;
+}
+.stat-card:hover { transform: translateY(-5px) scale(1.02); }
+.stat-1 { background: linear-gradient(135deg, #6366F1, #8B5CF6); }
+.stat-2 { background: linear-gradient(135deg, #EC4899, #F43F5E); }
+.stat-3 { background: linear-gradient(135deg, #06B6D4, #3B82F6); }
+.stat-4 { background: linear-gradient(135deg, #10B981, #84CC16); }
+.btn { border-radius: 12px !important; font-weight: 600 !important; padding: 10px 20px !important; }
+.form-control, select { border-radius: 12px !important; padding: 11px !important; border: 1px solid #E5E7EB !important; }
+.table { background: white; border-radius: 14px; overflow: hidden; }
+.main-box { background: rgba(255,255,255,0.95); border-radius: 20px; padding: 25px; box-shadow: 0 10px 30px rgba(99,102,241,0.10); border: 1px solid rgba(255,255,255,0.9); margin-top: 20px; margin-bottom: 20px; }

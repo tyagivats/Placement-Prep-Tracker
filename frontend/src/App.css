@@ -1,0 +1,29 @@
+* { font-family: 'Segoe UI', sans-serif; }
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+.glass-card {
+  background: rgba(255,255,255,0.95);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  backdrop-filter: blur(10px);
+}
+.stat-card {
+  border: none !important;
+  border-radius: 16px !important;
+  color: white;
+  padding: 20px !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+.stat-card:hover { transform: translateY(-5px); }
+.stat-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+.stat-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.stat-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.stat-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+.btn { border-radius: 10px !important; font-weight: 600 !important; padding: 10px 20px !important; }
+.form-control, select { border-radius: 10px !important; padding: 10px !important; }
+.table { background: white; border-radius: 12px; overflow: hidden; }
+.main-box { background: white; border-radius: 20px; padding: 25px; box-shadow: 0 15px 35px rgba(0,0,0,0.2); margin-top: 20px; margin-bottom: 30px; }
